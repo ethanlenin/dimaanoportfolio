@@ -1,0 +1,243 @@
+@import url('https://fonts.googleapis.com/css2?family=Silkscreen&family=VT323&display=swap');
+
+body {
+    background: linear-gradient(
+        to bottom,
+        #4169E1,
+        #00008B
+    );
+
+    color: white;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Silkscreen', monospace;
+    font-size: 55px;
+}
+
+p {
+    font-family: 'VT323', monospace;
+    font-size: 25px;
+}
+
+a {
+    font-family: 'Silkscreen', monospace;
+}
+
+
+.intro-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 35px;
+}
+
+.intro-box .box-content {
+    text-align: left;
+}
+
+.intro-box {
+    width: 600px;
+    flex-shrink: 0;
+
+    background-color: #bdbdbd;
+
+    border-top: 5px solid #858585;
+    border-left: 5px solid #858585;
+    border-right: 5px solid #111111;
+    border-bottom: 5px solid #111111;
+
+    box-shadow: 4px 4px 0px #000000;
+}
+
+
+.box-header {
+    height: 35px;
+    background-color: #2000bd;
+
+    border-top: 3px solid #8888ff;
+    border-left: 3px solid #8888ff;
+    border-bottom: 5px solid #555555;
+}
+
+.box-content { padding: 15px;
+    color: #111111;
+    font-family: 'VT323', monospace;
+    font-size: 25px;
+    line-height: 1.2;
+    
+    .intro-box .box-content {
+    text-align: center;
+}
+   
+}
+
+.picture-frame {
+    width: 220px;
+    padding: 10px;
+    box-sizing: border-box;
+
+    background-color: #eeeeee;
+    border: 5px solid #888888;
+
+    box-shadow: 4px 4px 0px black;
+    flex-shrink: 0;
+}
+
+.profile-image {
+    display: block;
+    width: 100%;
+    height: 200px;
+
+    object-fit: contain;
+    image-rendering: pixelated;
+}
+
+.about-box {
+    width: 1200px;
+    max-width: 100%;
+
+    margin: 40px auto 0 auto;
+    box-sizing: border-box;
+
+    background-color: #bdbdbd;
+
+    border-top: 5px solid #858585;
+    border-left: 5px solid #858585;
+    border-right: 5px solid #111111;
+    border-bottom: 5px solid #111111;
+
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.song-box {
+    width: 900px;
+    max-width: 100%;
+
+    margin: 40px auto 0 auto;
+    box-sizing: border-box;
+
+    background-color: #bdbdbd;
+
+    border-top: 5px solid #858585;
+    border-left: 5px solid #858585;
+    border-right: 5px solid #111111;
+    border-bottom: 5px solid #111111;
+
+    box-shadow: 4px 4px 0px #000000;
+}
+
+.song-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.music-column {
+    width: 350px;
+    flex-shrink: 0;
+}
+
+.music-player {
+    width: 350px;
+    box-sizing: border-box;
+
+    background-color: #999999;
+    padding: 12px;
+
+    border-top: 4px solid #eeeeee;
+    border-left: 4px solid #eeeeee;
+    border-right: 4px solid #444444;
+    border-bottom: 4px solid #444444;
+
+    margin-top: 15px;
+}
+
+.player-screen {
+    background-color: #111111;
+    color: #00ff66;
+
+    padding: 8px;
+
+    font-family: 'VT323', monospace;
+    text-align: center;
+}
+
+.player-screen p {
+    margin: 5px;
+}
+
+.music-player audio {
+    width: 100%;
+    margin-top: 10px;
+}
+
+
+.gallery-box {
+    width: 420px;
+    flex-shrink: 0;
+    background-color: transparent;
+    box-shadow: none;
+    border: none;
+}
+
+
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.gallery-grid img {
+    display: block;
+    width: 100%;
+    height: 140px;
+
+    object-fit: cover;
+
+    background-color: white;
+    border: 4px solid #888888;
+
+    box-sizing: border-box;
+}
+
+@media (max-width: 950px) {
+
+    .intro-section {
+        flex-wrap: wrap;
+    }
+
+    .intro-box {
+        width: 100%;
+    }
+
+    .song-layout {
+        flex-wrap: wrap;
+    }
+
+    .music-column,
+    .music-player,
+    .gallery-box {
+        max-width: 100%;
+    }
+
+}
+
+.about-box {
+    position: relative;
+}
+
+.spider-decoration {
+    position: absolute;
+    top: -55px;
+    right: -25px;
+    width: 100px;
+    height: auto;
+    image-rendering: pixelated;
+    z-index: 2;
+
+    transform: rotate(15deg);
+}
